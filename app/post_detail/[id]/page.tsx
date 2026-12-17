@@ -9,7 +9,7 @@ import type { Post } from "../../types/Post";
 import LodingMessage from "@/app/_components/common/LodingMessage";
 import ErrorMessage from "@/app/_components/common/ErrorMessage";
 
-import { getPostDetailApi } from "@/app/_lib/api/PostDetailApi";
+import { getPostDetailApi } from "@/app/_libs/api/PostDetailApi";
 
 
 export default function PostDetail(){

@@ -4,7 +4,7 @@ import { useState, type ChangeEvent, type SubmitEvent } from "react";
 
 import type { Form, ValiData } from "@/app/types/Post";
 
-import { setContactApi } from "../_lib/api/ContactApi";
+import { setContactApi } from "../_libs/api/ContactApi";
 
 export default function Contact(){
 
