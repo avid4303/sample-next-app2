@@ -5,7 +5,7 @@ import Link from 'next/link';
 import { useEffect, useState } from 'react';
 
 import type { Post } from '../types/Post';
-import { getPostApi } from '../_lib/api/PostsApi';
+import { getPostApi } from '../_libs/api/PostsApi';
 
 import LodingMessage from '../_components/common/LodingMessage';
 import ErrorMessage from '../_components/common/ErrorMessage';
